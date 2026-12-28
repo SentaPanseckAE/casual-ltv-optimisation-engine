@@ -98,9 +98,9 @@ maxCustomers = int(budget // costPerCustomer)
 
 eligible = df[df["expectedIncrementalProfit"] > 0].copy()
 
-selected = eligible.nlargest(maxCustomers, "expected_incremental_profit")
+selected = eligible.nlargest(maxCustomers, "expectedIncrementalProfit")
 
 print("Customers selected: ", len(selected))
 print("Intervention cost: ", len(selected) * costPerCustomer)
 
-print("Estimated incremental profit: ", selected["expected_incremental_profit"].sum())
+print("Estimated incremental profit: ", selected["expectedIncrementalProfit"].sum())
